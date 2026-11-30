@@ -90,7 +90,7 @@ const Navbar = () => {
   const educaActive = ["/educa", "/cursos"].some(isActive);
 
   const topLink = (active: boolean) =>
-    `px-3 lg:px-4 py-2 text-sm font-medium rounded-lg transition-colors duration-300 ${
+    `px-2 lg:px-4 py-2 text-sm font-medium rounded-lg transition-colors duration-300 ${
       active ? "text-white bg-white/15" : "text-white/85 hover:text-white hover:bg-white/10"
     }`;
 
@@ -176,6 +176,11 @@ const Navbar = () => {
               Projetos
             </Link>
 
+            {/* Manuais de montagem e plantio em PDF (dono, 30/11/2026: "coloque /manuais no menu") */}
+            <Link to="/manuais" className={topLink(isActive("/manuais"))}>
+              Manuais
+            </Link>
+
             {/* Produtos: prototipos do projeto PIPE (ainda nao estao a venda) */}
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
@@ -255,6 +260,9 @@ const Navbar = () => {
               <div className="border-t border-border my-2" />
               <Link to="/projetos" className={mobileLink(isActive("/projetos"))} onClick={close}>
                 Projetos
+              </Link>
+              <Link to="/manuais" className={mobileLink(isActive("/manuais"))} onClick={close}>
+                Manuais
               </Link>
               <Link to="/produtos" className={mobileLink(isActive("/produtos"))} onClick={close}>
                 Produtos (protótipos)
