@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T05:15:03",
+  "atualizado_em": "2026-12-02T05:15:03",
   "series": {
     "boi-gordo": {
       "pontos": 98,
@@ -137,15 +137,11 @@
       "amplitude_pct": 22.67
     },
     "cafe-arabica": {
-      "pontos": 98,
-      "var_7d_pct": -2.21,
-      "var_30d_pct": 3.57,
-      "var_inicio_pct": -3.89,
+      "pontos": 99,
+      "var_7d_pct": -2.54,
+      "var_30d_pct": 2.38,
+      "var_inicio_pct": -5.0,
       "recentes": [
-        [
-          "16/10/2026",
-          1601.25
-        ],
         [
           "19/10/2026",
           1606.94
@@ -261,10 +257,14 @@
         [
           "30/11/2026",
           1655.43
+        ],
+        [
+          "01/12/2026",
+          1636.34
         ]
       ],
       "primeiro": "10/07/2026",
-      "ultimo": "30/11/2026",
+      "ultimo": "01/12/2026",
       "minimo": 1511.31,
       "minimo_em": "22/09/2026",
       "maximo": 1826.58,
@@ -272,15 +272,11 @@
       "amplitude_pct": 20.86
     },
     "cafe-robusta": {
-      "pontos": 88,
-      "var_7d_pct": -6.37,
-      "var_30d_pct": -9.92,
-      "var_inicio_pct": -18.19,
+      "pontos": 89,
+      "var_7d_pct": -3.44,
+      "var_30d_pct": -10.1,
+      "var_inicio_pct": -18.35,
       "recentes": [
-        [
-          "16/10/2026",
-          963.28
-        ],
         [
           "19/10/2026",
           973.27
@@ -396,10 +392,14 @@
         [
           "30/11/2026",
           875.94
+        ],
+        [
+          "01/12/2026",
+          874.27
         ]
       ],
       "primeiro": "24/07/2026",
-      "ultimo": "30/11/2026",
+      "ultimo": "01/12/2026",
       "minimo": 870.08,
       "minimo_em": "26/11/2026",
       "maximo": 1114.0,
@@ -407,10 +407,10 @@
       "amplitude_pct": 28.03
     },
     "leite": {
-      "pontos": 6,
-      "var_7d_pct": -4.22,
-      "var_30d_pct": -4.22,
-      "var_inicio_pct": 4.01,
+      "pontos": 7,
+      "var_7d_pct": -5.15,
+      "var_30d_pct": -5.15,
+      "var_inicio_pct": -1.34,
       "recentes": [
         [
           "04/2026",
@@ -435,15 +435,19 @@
         [
           "09/2026",
           2.765
+        ],
+        [
+          "10/2026",
+          2.6227
         ]
       ],
       "primeiro": "04/2026",
-      "ultimo": "09/2026",
-      "minimo": 2.6584,
-      "minimo_em": "04/2026",
+      "ultimo": "10/2026",
+      "minimo": 2.6227,
+      "minimo_em": "10/2026",
       "maximo": 2.8869,
       "maximo_em": "08/2026",
-      "amplitude_pct": 8.6
+      "amplitude_pct": 10.07
     },
     "milho": {
       "pontos": 98,
