@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-14",
  "proxima_atualizacao": "semanal (segunda-feira)",
  "aviso": "Lista de triagem montada automaticamente a partir das páginas oficiais dos órgãos. Prazo, quem pode participar e contrapartida se confirmam sempre no edital oficial (link de cada item).",
  "criterio_fomento": "proposta feita por empresa, recurso não reembolsável (fundo perdido, subvenção, prêmio, bolsa ou contrato pago) e contrapartida declarada de até 20%",
@@ -8,7 +8,6 @@
  "orgaos": [
   "FINEP",
   "FAPESP",
-  "FAPs de outros estados",
   "CNPq",
   "Petrobras",
   "SENAI / SESI",
@@ -18,9 +17,9 @@
   "Empresas e programas privados"
  ],
  "totais": {
-  "fomento": 31,
+  "fomento": 28,
   "mei": 7,
-  "itens": 36,
+  "itens": 33,
   "previstos": 0
  },
  "fontes": [
@@ -70,31 +69,6 @@
    ]
   },
   {
-   "id": "fapesp:18349",
-   "orgao": "FAPESP",
-   "titulo": "PIPE Jornada Tecnológica Indústria do Futuro – Fase 1",
-   "url": "https://fapesp.br/18349",
-   "prazo": "2026-12-09",
-   "fluxo_continuo": false,
-   "recurso": "não reembolsável",
-   "contrapartida": null,
-   "contrapartida_min_pct": null,
-   "mei": false,
-   "mei_regra": "normas PIPE: 'Não se considera empresa: ... microempreendedor individual'",
-   "abrangencia": "SP",
-   "publico": "pesquisador ou empresa sediada em SP",
-   "resumo": "Data-limite para apresentação da proposta completa para propostas enquadradas: 09/12/2026 Área: inovação Programa: PIPE",
-   "novo": false,
-   "visto_desde": "2026-10-13",
-   "fonte_coleta": "FAPESP",
-   "tambem_em": [],
-   "restricao": null,
-   "guia_cultivee": null,
-   "secoes": [
-    "fomento"
-   ]
-  },
-  {
    "id": "fapesp:18434",
    "orgao": "FAPESP",
    "titulo": "PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
@@ -137,58 +111,6 @@
    "novo": false,
    "visto_desde": "2026-11-23",
    "fonte_coleta": "FAPESP",
-   "tambem_em": [],
-   "restricao": null,
-   "guia_cultivee": null,
-   "secoes": [
-    "fomento"
-   ]
-  },
-  {
-   "id": "sebrae:1818455fa4",
-   "orgao": "FAPs de outros estados",
-   "titulo": "Chamada FAPEMIG/SEDE nº 018/2026 – HubMG GOV: Resolução de Desafios Públicos por Meio de Inovação Aberta",
-   "url": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
-   "prazo": "2026-12-09",
-   "fluxo_continuo": false,
-   "recurso": "não reembolsável",
-   "contrapartida": "pede contrapartida (ficha do Sebrae PR; percentual no edital) (via Sebrae PR (boletim))",
-   "contrapartida_min_pct": null,
-   "mei": null,
-   "mei_regra": null,
-   "abrangencia": "Brasil",
-   "publico": "startup / pequena empresa",
-   "resumo": "A Chamada FAPEMIG/SEDE nº 018/2026 – HubMG GOV: Resolução de Desafios Públicos por Meio de Inovação Aberta disponibiliza R$ 20 milhões em recursos não reembolsáveis para projetos de pesquisa, desenvolvimento e inovação (PD&I) voltados à resolução de desafios públicos por meio da inovação aberta.",
-   "novo": false,
-   "visto_desde": "2026-11-02",
-   "fonte_coleta": "Sebrae Startups",
-   "tambem_em": [
-    "Sebrae PR (boletim)"
-   ],
-   "restricao": null,
-   "guia_cultivee": null,
-   "secoes": [
-    "fomento"
-   ]
-  },
-  {
-   "id": "cnpq:2026-30",
-   "orgao": "CNPq",
-   "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação – MAI/DAI",
-   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
-   "prazo": "2026-12-11",
-   "fluxo_continuo": false,
-   "recurso": "não reembolsável",
-   "contrapartida": null,
-   "contrapartida_min_pct": null,
-   "mei": null,
-   "mei_regra": null,
-   "abrangencia": "Brasil",
-   "publico": "pesquisador/ICT, empresa",
-   "resumo": "visualIEFloatFix\"> A edição de 2026 do Programa de Mestrado e Doutorado para Inovação (MAI/DAI), que estimula a realização de pesquisas de mestrado e doutorado em universidades em parceria com empresas, recebe propostas até o dia 11 de dezembro. A chamada é realizada pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) e conta com a parceria da Coordenação de Aperfeiçoamento d",
-   "novo": false,
-   "visto_desde": "2026-10-13",
-   "fonte_coleta": "CNPq",
    "tambem_em": [],
    "restricao": null,
    "guia_cultivee": null,
@@ -765,7 +687,7 @@
    "abrangencia": "Brasil (federal; edital municipal ou estadual, conferir)",
    "publico": "MEI",
    "resumo": "Esta Chamada é Dirigida a Pessoas com 18 anos ou Mais. Atenção Artista Independente, principalmente de Literatura, Música e Cinema! Estão abertas as submissões para a nossa próxima edição [janeiro/março de 2027], que será lançada em 24 de janeiro com o TEMA: experiências extra-sensoriais",
-   "novo": true,
+   "novo": false,
    "visto_desde": "2026-11-30",
    "fonte_coleta": "Mapas Culturais",
    "tambem_em": [],
@@ -790,7 +712,7 @@
    "abrangencia": "Brasil (federal; edital municipal ou estadual, conferir)",
    "publico": "MEI",
    "resumo": "Estão abertas as inscrições para a Antologia te vejo nas entrelinhas, 2027 Atenção: este edital é estritamente para pessoas com 18 anos ou mais.",
-   "novo": true,
+   "novo": false,
    "visto_desde": "2026-11-30",
    "fonte_coleta": "Mapas Culturais",
    "tambem_em": [],
