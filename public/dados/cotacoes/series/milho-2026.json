@@ -3,7 +3,7 @@
   "ano": "2026",
   "fonte": "CEPEA/ESALQ",
   "licenca": "CC BY-NC 4.0",
-  "atualizado_em": "2026-12-18T05:15:03",
+  "atualizado_em": "2026-12-19T05:15:03",
   "pontos": [
     {
       "data_ref": "10/07/2026",
@@ -552,6 +552,11 @@
       "data_ref": "17/12/2026",
       "valor": 65.93,
       "var_pct": 0.02
+    },
+    {
+      "data_ref": "18/12/2026",
+      "valor": 65.73,
+      "var_pct": -0.3
     }
   ]
 }
