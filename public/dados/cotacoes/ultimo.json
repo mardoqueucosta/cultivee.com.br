@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T05:15:03",
+  "gerado_em": "2026-12-20T05:15:03",
   "data_carrossel": "18/12/2026",
   "fonte": "CEPEA/ESALQ",
   "fonte_url": "https://cepea.org.br",
@@ -17,7 +17,7 @@
       "data_ref": "18/12/2026",
       "ref_rotulo": "18/12",
       "periodicidade": "diaria",
-      "defasagem_dias": 1,
+      "defasagem_dias": 2,
       "var_pct": -0.16,
       "var_base": "17/12/2026",
       "sequencia": {
@@ -52,7 +52,7 @@
       "data_ref": "18/12/2026",
       "ref_rotulo": "18/12",
       "periodicidade": "diaria",
-      "defasagem_dias": 1,
+      "defasagem_dias": 2,
       "var_pct": 1.34,
       "var_base": "17/12/2026",
       "sequencia": {
@@ -87,7 +87,7 @@
       "data_ref": "18/12/2026",
       "ref_rotulo": "18/12",
       "periodicidade": "diaria",
-      "defasagem_dias": 1,
+      "defasagem_dias": 2,
       "var_pct": 1.48,
       "var_base": "17/12/2026",
       "sequencia": {
@@ -122,7 +122,7 @@
       "data_ref": "18/12/2026",
       "ref_rotulo": "18/12",
       "periodicidade": "diaria",
-      "defasagem_dias": 1,
+      "defasagem_dias": 2,
       "var_pct": -0.3,
       "var_base": "17/12/2026",
       "sequencia": {
@@ -157,7 +157,7 @@
       "data_ref": "18/12/2026",
       "ref_rotulo": "18/12",
       "periodicidade": "diaria",
-      "defasagem_dias": 1,
+      "defasagem_dias": 2,
       "var_pct": 0.96,
       "var_base": "17/12/2026",
       "sequencia": {
@@ -192,7 +192,7 @@
       "data_ref": "10/2026",
       "ref_rotulo": "out/26",
       "periodicidade": "mensal",
-      "defasagem_dias": 79,
+      "defasagem_dias": 80,
       "var_pct": -5.15,
       "var_base": "09/2026",
       "sequencia": null,
@@ -211,7 +211,7 @@
       "data_ref": "18/12/2026",
       "ref_rotulo": "18/12",
       "periodicidade": "diaria",
-      "defasagem_dias": 1,
+      "defasagem_dias": 2,
       "var_pct": 1.46,
       "var_base": "17/12/2026",
       "sequencia": {
